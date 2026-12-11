@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard</title>
+    <link rel="stylesheet" href="style.css"> <!--link to css-->
+</head>
+<body>
+    <h1>My Personal Dashboard</h1>
+    <p id="greeting-message">Loading greeting...</p>
+
+    <!--This is the profile card section to show the information-->
+    <section id="profile-card">
+        <h2 id="display-name">Noor Shaia</h2>
+        <p id="display-email">shaiana@vcu.edu</p>
+        <p>Favorite Color: <span id="display-color">Light Pink</span></p>
+        <p>Favorite Animal: <span id="display-animal">Turtle</span></p>
+    </section>
+
+
+    <!--This is the user input form (I updated it to include visible labels for the inputs)-->
+    <form id="user-form">
+        <h2>Update Profile</h2>
+        <label for="name">Name:</label>
+        <input id="name" placeholder="Name" required>
+        <label for="email">Email:</label>
+        <input id="email" type="email" placeholder="Email" required>
+        <label for="color">Favorite Color:</label>
+        <input id="color" placeholder="Favorite Color" required>
+        <label for="animal">Favorite Animal:</label>
+        <input id="animal" placeholder="Favorite Animal" required>
+        <button type="submit">Update Profile</button>
+    </form>
+
+    <!--This is the to-do list section-->
+    <section id="todo-section">
+        <h2>My To-Do List</h2>
+        <input id="todo-input" placeholder="Enter a task">
+        <button id="add-todo">Add Task</button>
+        <button id="sort-todos">Sort Tasks</button>
+        
+        <input id="filter-input" placeholder="Filter tasks">
+        <button id="filter-todos">Filter Tasks</button>
+
+        <button id="save-json">Save as JSON</button>
+        <button id="load-json">Load from JSON</button>
+        
+        <p id="todo-status"></p>
+
+        <ul id="todo-list"></ul>
+    </section>
+
+    <!--This is the user data section for the API-->
+    <section id="users-section">
+        <h2>External User Data</h2>
+        <button id="load-users" type="button">View Users</button>
+
+        <div id="user-results">
+            <p>Select "View Users" to see user data.</p>
+        </div>
+    </section>
+
+    <script src="dashboard_project.js"></script> <!--link to javascript-->
+
+</body>
+</html>
